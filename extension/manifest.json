@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Self Cyber Home — Paste Guard",
+  "version": "1.0.0",
+  "description": "Local-first AI paste guardrail for ChatGPT, Gemini, and Perplexity powered by 127.0.0.1:8000.",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1:8000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Self Cyber Home"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://gemini.google.com/*",
+        "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
+        "https://www.google.com/*",
+        "https://www.bing.com/*",
+        "https://duckduckgo.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+backend/.venv/
+backend/venv/
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime / Logs
+.self_cyber_home_pids.json
+data/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.env
+*.env

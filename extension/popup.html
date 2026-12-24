@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Self Cyber Home</title>
+    <style>
+      body {
+        margin: 0;
+        width: 290px;
+        padding: 16px;
+        background: #0b111e;
+        color: #e6edf7;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 14px;
+      }
+      .title {
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .sub {
+        font-size: 11px;
+        color: #8b9bb4;
+        font-family: Consolas, monospace;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 12px;
+        padding: 7px 10px;
+        background: #121b2e;
+        border: 1px solid #1f2b42;
+        border-radius: 8px;
+        margin-bottom: 8px;
+      }
+      .pill {
+        font-weight: 700;
+        font-size: 11px;
+        padding: 2px 8px;
+        border-radius: 999px;
+      }
+      .ok {
+        color: #10b981;
+        background: rgba(16, 185, 129, 0.15);
+      }
+      .bad {
+        color: #ef4444;
+        background: rgba(239, 68, 68, 0.15);
+      }
+      .toggle-btn {
+        width: 100%;
+        margin-top: 8px;
+        padding: 10px;
+        border: none;
+        border-radius: 9px;
+        font-weight: 800;
+        font-size: 13px;
+        cursor: pointer;
+      }
+      .toggle-btn.on {
+        background: #10b981;
+        color: #032015;
+      }
+      .toggle-btn.off {
+        background: #374151;
+        color: #f3f4f6;
+      }
+      .dash-link {
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+        font-size: 12px;
+        color: #38bdf8;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div>
+        <div class="title">🛡️ Self Cyber Home</div>
+        <div class="sub">127.0.0.1:8000</div>
+      </div>
+    </div>
+
+    <div class="row">
+      <span>Loopback API</span>
+      <span id="connPill" class="pill">Checking...</span>
+    </div>
+
+    <div class="row">
+      <span>Audit Hash Chain</span>
+      <span id="chainPill" class="pill">--</span>
+    </div>
+
+    <button id="toggleBtn" class="toggle-btn off" disabled>Loading...</button>
+    <a class="dash-link" href="http://127.0.0.1:5173" target="_blank" rel="noreferrer">
+      Open Local Dashboard →
+    </a>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
